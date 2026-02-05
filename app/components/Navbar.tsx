@@ -64,12 +64,7 @@ export default function Navbar() {
 
 
                 <div className="hidden lg:flex items-center gap-4">
-                    <Link
-                        href={brandConfig.actions.demo.href}
-                        className="px-4 py-2 rounded-md border border-slate-300 text-[15px] font-medium text-slate-700 hover:bg-slate-50 transition-all"
-                    >
-                        {brandConfig.actions.demo.text}
-                    </Link>
+
                     <Link
                         href={brandConfig.actions.access.href}
                         className="px-4 py-2 rounded-md bg-slate-900 text-white text-[15px] font-medium hover:bg-slate-800 transition-all shadow-sm"

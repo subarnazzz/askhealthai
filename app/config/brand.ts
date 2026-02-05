@@ -14,7 +14,7 @@ export const brandConfig = {
     ],
     actions: {
         access: { text: "Request Access", href: "#waitlist" },
-        demo: { text: "Connect for Demo", href: "#demo" },
+
         waitlist: { text: "Join the Waitlist", href: "#waitlist" },
     },
     features: [
