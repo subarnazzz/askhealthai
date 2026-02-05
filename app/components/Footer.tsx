@@ -8,7 +8,7 @@ export default function Footer() {
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-12 mb-16">
                     <div className="md:col-span-4 flex flex-col gap-8">
                         <div className="text-2xl font-bold flex items-center gap-2">
-                            <div className="relative w-8 h-8">
+                            <div className="relative w-10 h-10">
                                 <Image
                                     src={brandConfig.logo}
                                     alt={`${brandConfig.name} Logo`}
@@ -37,9 +37,7 @@ export default function Footer() {
                             <h4 className="text-[10px] font-bold tracking-widest uppercase text-slate-500">Company</h4>
                             <nav className="flex flex-col gap-4 text-sm font-medium text-slate-400">
                                 <a href="#" className="hover:text-white transition-colors">Home</a>
-                                <a href="#" className="hover:text-white transition-colors">About</a>
-                                <a href="#" className="hover:text-white transition-colors">Careers</a>
-                                <a href="#" className="hover:text-white transition-colors">Blog</a>
+                                <a href="#aboutus" className="hover:text-white transition-colors">About</a>
                             </nav>
                         </div>
                         <div className="flex flex-col gap-6">
@@ -47,8 +45,8 @@ export default function Footer() {
                             <nav className="flex flex-col gap-4 text-sm font-medium text-slate-400">
                                 <a href={`mailto:hello@${brandConfig.name.toLowerCase()}.ai`} className="hover:text-white transition-colors">Email Us</a>
                                 <span className="text-slate-400">(415) 801-0572</span>
-                                <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-                                <a href="#" className="hover:text-white transition-colors">Terms of Use</a>
+                                <a href="/privacy" className="hover:text-white transition-colors">Privacy Policy</a>
+                                <a href="/terms" className="hover:text-white transition-colors">Terms of Use</a>
                             </nav>
                         </div>
                     </div>
@@ -59,7 +57,7 @@ export default function Footer() {
                     <div className="flex gap-4">
                         <span>San Francisco, CA</span>
                         <span className="hidden md:inline">•</span>
-                        <span>Established 2014</span>
+                        <span>Established 2025</span>
                     </div>
                 </div>
             </div>

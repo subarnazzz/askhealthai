@@ -6,6 +6,7 @@ import Footer from "./components/Footer";
 import UnifiedRecord from "./components/UnifiedRecord";
 import Services from "./components/Services";
 import AccuracySection from "./components/AccuracySection";
+import Waitlist from "./components/Waitlist";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
       <Hero />
       <Services />
       <AccuracySection />
+      <Waitlist />
       <Footer />
     </main>
   );

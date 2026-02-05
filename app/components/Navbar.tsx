@@ -14,7 +14,7 @@ export default function Navbar() {
                 <div className="flex items-center gap-12">
 
                     <Link href="/" className="flex items-center gap-2">
-                        <div className="relative w-8 h-8">
+                        <div className="relative w-10 h-10">
                             <Image
                                 src={brandConfig.logo}
                                 alt={`${brandConfig.name} Logo`}
@@ -22,7 +22,7 @@ export default function Navbar() {
                                 className="object-contain"
                             />
                         </div>
-                        <span className="text-xl font-bold tracking-tight text-slate-900">
+                        <span className="text-2xl font-bold tracking-tight text-slate-900">
                             {brandConfig.name}
                         </span>
                     </Link>
@@ -94,7 +94,7 @@ export default function Navbar() {
 
                     <div className="flex-none w-full h-20 flex items-center justify-between px-6 border-b border-slate-100 bg-white z-[10000]">
                         <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
-                            <div className="relative w-8 h-8">
+                            <div className="relative w-10 h-10">
                                 <Image
                                     src={brandConfig.logo}
                                     alt={`${brandConfig.name} Logo`}
@@ -102,7 +102,7 @@ export default function Navbar() {
                                     className="object-contain"
                                 />
                             </div>
-                            <span className="text-xl font-bold tracking-tight text-slate-900">
+                            <span className="text-2xl font-bold tracking-tight text-slate-900">
                                 {brandConfig.name}
                             </span>
                         </Link>

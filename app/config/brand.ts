@@ -10,7 +10,6 @@ export const brandConfig = {
         { name: "Patients", href: "#patients", style: "arrow", color: "purple" },
         { name: "Research", href: "#research", style: "arrow", color: "cyan" },
         { name: "Technology", href: "#tech" },
-        { name: "Blogs", href: "#blogs" },
         { name: "About", href: "#aboutus" },
     ],
     actions: {
