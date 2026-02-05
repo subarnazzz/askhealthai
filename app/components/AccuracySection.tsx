@@ -1,6 +1,8 @@
+'use client';
 import { brandConfig } from '../config/brand';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
+import { handleSmoothScroll } from '../../lib/smoothScroll';
 
 const AccuracySection = () => {
     const accuracyData = brandConfig.accuracy;
@@ -66,7 +68,11 @@ const AccuracySection = () => {
                             </p>
                         </div>
 
-                        <Link href={accuracyData.cta.href} className="group flex items-center justify-between bg-slate-900 text-white px-8 py-5 rounded-full w-full sm:w-[75%] gap-8 hover:bg-slate-800 transition-all shadow-xl shadow-slate-900/10">
+                        <Link
+                            href={accuracyData.cta.href}
+                            onClick={(e) => handleSmoothScroll(e, accuracyData.cta.href)}
+                            className="group flex items-center justify-between bg-slate-900 text-white px-8 py-5 rounded-full w-full sm:w-[75%] gap-8 hover:bg-slate-800 transition-all shadow-xl shadow-slate-900/10"
+                        >
                             <span className="text-lg font-bold">{accuracyData.cta.text}</span>
                             <div className="bg-white/10 p-2 rounded-full group-hover:translate-x-1.5 transition-transform">
                                 <ArrowRight className="w-5 h-5" />

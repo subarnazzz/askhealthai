@@ -1,6 +1,9 @@
+'use client';
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import { brandConfig } from "../config/brand";
+import { handleSmoothScroll } from "../../lib/smoothScroll";
 
 const FeatureSection = ({
     id,
@@ -73,14 +76,18 @@ const FeatureSection = ({
                             </div>
                         )}
 
-                        <button className="group flex cursor-pointer items-center gap-4 text-slate-900 font-bold transition-all">
+                        <Link
+                            href="#waitlist"
+                            onClick={(e) => handleSmoothScroll(e, "#waitlist")}
+                            className="group flex cursor-pointer items-center gap-4 text-slate-900 font-bold transition-all"
+                        >
                             <span className="text-lg border-b-2 border-transparent group-hover:border-slate-900 pb-0.5 transition-all">
                                 {linkText}
                             </span>
                             <div className={`p-2 rounded-lg transition-all duration-300 shadow-sm ${currentTheme.iconBg} ${currentTheme.iconText} ${currentTheme.hoverBg}`}>
                                 <ArrowUpRight className="w-5 h-5" />
                             </div>
-                        </button>
+                        </Link>
                     </div>
 
                 </div>

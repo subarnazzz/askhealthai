@@ -15,7 +15,7 @@ export const brandConfig = {
     actions: {
         access: { text: "Request Access", href: "#waitlist" },
 
-        waitlist: { text: "Join the Waitlist", href: "#waitlist" },
+        waitlist: { text: "Request Access", href: "#waitlist" },
     },
     features: [
         {
@@ -46,14 +46,14 @@ export const brandConfig = {
                 title: "For Patients",
                 subtitle: "Simplified care, powered by your Unified Medical Record",
                 linkText: "Learn how we can simplify your care",
-                href: "#patients",
+                href: "#waitlist",
                 color: "purple", // Light purple bg
             },
             {
                 title: "For Life Sciences",
                 subtitle: "Non-interventional research, simplified",
                 linkText: "Learn how we can simplify your research",
-                href: "#research",
+                href: "#waitlist",
                 color: "cyan", // Light cyan bg
             }
         ],
@@ -62,8 +62,7 @@ export const brandConfig = {
             title: "Explore the latest evolution of our patient app.",
             description: "Connecting real experiences to real insights. Discover how our enhanced app empowers patients and advances research.",
             image: "/hero_lifestyle.png",
-            ctaPrimary: { text: "Explore the app", href: "#waitlist" },
-            ctaSecondary: { text: "One pager", href: "#demo" },
+            ctaPrimary: { text: "Request Access", href: "#waitlist" },
             decorative: [
                 { date: "Sep 19", label: "New", title: "Version 2.0 Launched" },
                 { date: "Aug 15", label: "Archive", title: "Internal Beta" }
@@ -113,6 +112,6 @@ export const brandConfig = {
             { name: "MedPulse 4", value: 68 },
             { name: "CareLogic", value: 45 },
         ],
-        cta: { text: "Join the waitlist", href: "#waitlist" }
+        cta: { text: "Request Access", href: "#waitlist" }
     }
 };

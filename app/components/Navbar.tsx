@@ -4,9 +4,15 @@ import Link from "next/link";
 import Image from "next/image";
 import { brandConfig } from "../config/brand";
 import { ArrowUpRight, Menu, X } from "lucide-react";
+import { handleSmoothScroll as utilsHandleSmoothScroll } from "../../lib/smoothScroll";
 
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
+
+    const handleSmoothScroll = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+        utilsHandleSmoothScroll(e, href);
+        setIsOpen(false);
+    };
 
     return (
         <nav className="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100 h-20 flex items-center">
@@ -37,6 +43,7 @@ export default function Navbar() {
                                 <Link
                                     key={item.name}
                                     href={item.href}
+                                    onClick={(e) => handleSmoothScroll(e, item.href)}
                                     className={`
                                         group flex items-center gap-1 text-[15px] font-medium transition-colors
                                         ${isPurple ? "hover:text-purple-600" : ""}
@@ -67,6 +74,7 @@ export default function Navbar() {
 
                     <Link
                         href={brandConfig.actions.access.href}
+                        onClick={(e) => handleSmoothScroll(e, brandConfig.actions.access.href)}
                         className="px-4 py-2 rounded-md bg-slate-900 text-white text-[15px] font-medium hover:bg-slate-800 transition-all shadow-sm"
                     >
                         {brandConfig.actions.access.text}
@@ -114,7 +122,7 @@ export default function Navbar() {
                             <Link
                                 key={item.name}
                                 href={item.href}
-                                onClick={() => setIsOpen(false)}
+                                onClick={(e) => handleSmoothScroll(e, item.href)}
                                 className="text-[17px] font-medium text-slate-900 border-b border-slate-50 pb-4 flex items-center justify-between"
                             >
                                 <span>{item.name}</span>
@@ -132,16 +140,10 @@ export default function Navbar() {
                         ))}
 
                         <div className="flex flex-col gap-3 mt-4 pb-12">
-                            <Link
-                                href={brandConfig.actions.demo.href}
-                                onClick={() => setIsOpen(false)}
-                                className="w-full py-3.5 text-center text-base font-medium text-slate-700 bg-slate-50 border border-slate-100 rounded-xl"
-                            >
-                                {brandConfig.actions.demo.text}
-                            </Link>
+
                             <Link
                                 href={brandConfig.actions.access.href}
-                                onClick={() => setIsOpen(false)}
+                                onClick={(e) => handleSmoothScroll(e, brandConfig.actions.access.href)}
                                 className="w-full py-3.5 text-center text-base font-medium text-white bg-slate-900 rounded-xl shadow-lg shadow-slate-200"
                             >
                                 {brandConfig.actions.access.text}

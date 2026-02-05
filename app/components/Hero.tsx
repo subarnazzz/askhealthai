@@ -1,7 +1,9 @@
+'use client'
 import Link from "next/link";
 import Image from "next/image";
 import { brandConfig } from "../config/brand";
 import { ArrowUpRight } from "lucide-react";
+import { handleSmoothScroll } from "../../lib/smoothScroll";
 
 export default function Hero() {
     return (
@@ -37,6 +39,7 @@ export default function Hero() {
 
                                     <Link
                                         href={card.href}
+                                        onClick={(e) => handleSmoothScroll(e, card.href)}
                                         className={`
                                             inline-flex items-center gap-2 text-base md:text-lg px-6 py-3 md:py-4 rounded-[1rem] transition-all mt-auto w-full sm:w-auto justify-center sm:justify-start
                                             ${isPurple
@@ -96,14 +99,13 @@ export default function Hero() {
                                 </p>
 
                                 <div className="flex flex-col sm:flex-row gap-4">
-                                    <Link href={brandConfig.hero.newRelease.ctaPrimary.href} className="group flex items-center justify-between bg-white text-black hover:bg-white/90 transition-all rounded-xl px-7 py-4 min-w-full sm:min-w-[200px]">
+                                    <Link
+                                        href={brandConfig.hero.newRelease.ctaPrimary.href}
+                                        onClick={(e) => handleSmoothScroll(e, brandConfig.hero.newRelease.ctaPrimary.href)}
+                                        className="group flex items-center justify-between bg-white text-black hover:bg-white/90 transition-all rounded-xl px-7 py-4 min-w-full sm:min-w-[200px]"
+                                    >
                                         <span className=" text-lg">{brandConfig.hero.newRelease.ctaPrimary.text}</span>
                                         <ArrowUpRight className="w-5 h-5 ml-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                                    </Link>
-
-                                    <Link href={brandConfig.hero.newRelease.ctaSecondary.href} className="group flex items-center justify-between border border-white/20 bg-white/5 hover:bg-white/10 transition-all rounded-xl px-7 py-4 min-w-full sm:min-w-[200px]">
-                                        <span className=" text-lg">{brandConfig.hero.newRelease.ctaSecondary.text}</span>
-                                        <ArrowUpRight className="w-5 h-5 ml-4" />
                                     </Link>
                                 </div>
                             </div>
