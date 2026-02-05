@@ -7,11 +7,11 @@ export const brandConfig = {
         accent: "#06B6D4", // Vibrant Cyan
     },
     navigation: [
-        { name: "About", href: "#aboutus" },
         { name: "Patients", href: "#patients", style: "arrow", color: "purple" },
         { name: "Research", href: "#research", style: "arrow", color: "cyan" },
         { name: "Technology", href: "#tech" },
         { name: "Blogs", href: "#blogs" },
+        { name: "About", href: "#aboutus" },
     ],
     actions: {
         access: { text: "Request Access", href: "#waitlist" },
@@ -22,7 +22,7 @@ export const brandConfig = {
         {
             title: "Unified Patient Record",
             description: "Connect real experiences to real insights. Discover how our enhanced app empowers patients and advances research.",
-            icon: "Database", // Lucide icon name
+            icon: "Database",
         },
         {
             title: "Simplified Care",
